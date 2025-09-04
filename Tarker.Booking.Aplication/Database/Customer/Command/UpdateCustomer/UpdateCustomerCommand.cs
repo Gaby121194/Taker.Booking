@@ -24,6 +24,7 @@ namespace Tarker.Booking.Aplication.Database.Customer.Command.UpdateCustomer
         {
             var customerEntity = _mapper.Map<Domain.Entities.CustomerEntity>(model);
             _databaseService.Customer.Update(customerEntity);
+            await _databaseService.SaveAsync();
             return model;
         }
     }

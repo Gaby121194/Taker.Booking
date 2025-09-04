@@ -19,6 +19,8 @@ using Tarker.Booking.Aplication.Database.User.Command.UpdateUserPassword;
 using Tarker.Booking.Aplication.Database.User.Queries.GetAllUsers;
 using Tarker.Booking.Aplication.Database.User.Queries.GetUserById;
 using Tarker.Booking.Aplication.Database.User.Queries.GetUserByUserNameAndPassword;
+using Tarker.Booking.Aplication.Validators.Booking;
+using Tarker.Booking.Aplication.Validators.Customer;
 using Tarker.Booking.Aplication.Validators.User;
 
 namespace Tarker.Booking.Aplication
@@ -69,6 +71,11 @@ namespace Tarker.Booking.Aplication
             services.AddTransient<IValidator<UpdateUserPasswordModel>, UpdateUserPasswordValidator>();
 
             services.AddTransient<IValidator<(string,string)>, GetUserByUserNameAndPasswordValidator>();
+            
+            services.AddTransient<IValidator<CreateCustomerModel>, CreateCustomerValidator>();
+            services.AddTransient<IValidator<UpdateCustomerModel>, UpdateCustomerValidator>();
+
+            services.AddTransient<IValidator<CreateBookingModel>, CreateBookingValidator>();
             #endregion
             // Add your service registrations here
             // services.AddTransient<IMyService, MyService>();

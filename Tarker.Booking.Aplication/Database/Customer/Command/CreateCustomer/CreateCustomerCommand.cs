@@ -18,8 +18,8 @@ namespace Tarker.Booking.Aplication.Database.Customer.Command.CreateCustomer
         public async Task<CreateCustomerModel> Execute(CreateCustomerModel model)
         {
             var customerEntity = _mapper.Map<Domain.Entities.CustomerEntity>(model);
-            _databaseService.Customer.Add(customerEntity);
-            _databaseService.SaveAsync();
+            await _databaseService.Customer.AddAsync(customerEntity);
+            await _databaseService.SaveAsync();
             return model;
         }
     }
