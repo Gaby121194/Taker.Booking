@@ -16,9 +16,9 @@
       "applicationUrl": "https://localhost:7205;http://localhost:5205",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "local",
-        "clientId": "5bd8e403-b394-48a3-aba0-27102ac53d0f",
-        "tenantId": "d514b9c0-d478-40e3-b096-69e5874722c0",
-        "secretKey": "eEZ8Q~whmpwvkD-eWYcNHUwvsUSbFTc8-mdOPa.H"
+        "clientId": "clientIdKeyVault",
+        "tenantId": "tenantIdKeyVault",
+        "secretKey": "secretKeyVault"
       }
     },
     "IIS Express": {
